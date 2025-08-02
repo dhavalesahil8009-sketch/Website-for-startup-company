@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>FLAMINGO FLY'S AS PVT. LTD. | Company Overview</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: #f9f9f9;
+      color: #333;
+    }
+
+    header {
+      background: #f75252;
+      color: white;
+      padding: 2rem 1rem;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.2rem;
+    }
+
+    header p {
+      font-size: 1.1rem;
+    }
+
+    section {
+      padding: 2rem 1rem;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .intro {
+      text-align: center;
+      animation: fadeIn 1s ease-in;
+    }
+
+    .regions {
+      display: flex;
+      justify-content: space-around;
+      flex-wrap: wrap;
+      margin-top: 2rem;
+    }
+
+    .region-card {
+      background: white;
+      padding: 1rem;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      margin: 1rem;
+      width: 200px;
+      text-align: center;
+      transition: transform 0.3s;
+    }
+
+    .region-card:hover {
+      transform: scale(1.05);
+    }
+
+    .spices-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 1.5rem;
+      margin-top: 2rem;
+    }
+
+    .spice-box {
+      background: #fff;
+      border-radius: 10px;
+      padding: 1rem;
+      text-align: center;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+      transition: transform 0.3s, background 0.3s;
+    }
+
+    .spice-box:hover {
+      background: #e85a4f;
+      color: white;
+      transform: translateY(-5px);
+    }
+
+    .spice-box img {
+      width: 70px;
+      margin-bottom: 0.1rem;
+    }
+
+    .section-title {
+      text-align: center;
+      color: #e85a4f;
+      margin-bottom: 1rem;
+      font-size: 1.5rem;
+    }
+
+    footer {
+      text-align: center;
+      background: #222;
+      color: white;
+      padding: 1rem;
+      margin-top: 3rem;
+      font-size: 0.9rem;
+    }
+
+     nav {
+      background-color: #a32047;
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      padding: 1rem;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      padding: 0.3rem 0.5rem;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+  .about {
+      text-align: center;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+
+  </style>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+<body>
+
+  <nav>
+    <a href="file:///C:/Users/sahil%20dhanaji%20dhaval/OneDrive/Desktop/website/home1.html ">Home</a>
+    <a href="file:///C:/Users/sahil%20dhanaji%20dhaval/OneDrive/Desktop/website/products1.html">Products</a>
+    <a href="file:///C:/Users/sahil%20dhanaji%20dhaval/OneDrive/Desktop/website/overviews.html ">Overview</a>
+    <a href="file:///C:/Users/sahil%20dhanaji%20dhaval/OneDrive/Desktop/website/help.html ">Help Us</a>
+  </nav>
+
+  <header>
+    <h1>FLAMINGO FLY'S AS PVT. LTD.</h1>
+    <p>Empowering the world with the finest Indian spices – Storing & Selling in 4 States</p>
+  </header>
+
+  <section class="intro" id="about">
+    <h2 class="section-title">About Us</h2>
+    <p>
+      FLAMINGO FLY'S AS PVT. LTD. is a leading spice trading and distribution company in India,
+      engaged in the storage and sale of all types of spices including turmeric, chili powder,
+      cumin, coriander, garam masala and more. We take pride in delivering high-quality, authentic
+      Indian spices across four major states.
+    </p>
+  </section>
+
+    <section id="sales">
+  <h2 class="section-title">Sales Overview (2019–2025)</h2>
+  <canvas id="salesChart" style="max-width: 100%; height: 400px;"></canvas>
+</section>
+
+  <script>
+  const ctx = document.getElementById('salesChart').getContext('2d');
+  const salesChart = new Chart(ctx, {
+    type: 'bar',
+    data: {
+      labels: ['2019', '2020', '2021', '2022', '2023', '2024', '2025'],
+      datasets: [{
+        label: 'Spice Sales (in tons)',
+        data: [20, 50, 90, 130, 180, 210, 240],
+        backgroundColor: '#e85a4f'
+      }]
+    },
+    options: {
+      responsive: true,
+      scales: {
+        y: {
+          beginAtZero: true,
+          title: {
+            display: true,
+            text: 'Tons'
+          }
+        },
+        x: {
+          title: {
+            display: true,
+            text: 'Year'
+          }
+        }
+      },
+      plugins: {
+        legend: {
+          display: false
+        }
+      }
+    }
+  });
+</script>
+
+  <section id="regions">
+    <h2 class="section-title">Our Presence</h2>
+    <div class="regions">
+      <div class="region-card">
+        <h3>Maharashtra</h3>
+        <p>Pune, Mumbai, Solapur, Nagpur, Nashik</p>
+      </div>
+      <div class="region-card">
+        <h3>Gujarat</h3>
+        <p>Ahmedabad, Surat, Rajkot, Vadodara</p>
+      </div>
+      <div class="region-card">
+        <h3>Rajasthan</h3>
+        <p>Jodhpur, Jaipur, Udaipur, Bikaner</p>
+      </div>
+      <div class="region-card">
+        <h3>Andhra Pradesh</h3>
+        <p>Vijayawada, Visakhapatnam, Guntur, Tirupati</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="spices">
+    <h2 class="section-title">Types of Spices We Offer</h2>
+    <div class="spices-grid">
+      <div class="spice-box">
+        <img src="cum3.jpg" alt="Cumin">
+        <h4>Cumin</h4>
+      </div>
+      <div class="spice-box">
+        <img src="must3.jpg" alt="Mustard">
+        <h4>Mustard</h4>
+      </div>
+      <div class="spice-box">
+        <img src="card.jpg" alt="Cardamom">
+        <h4>Cardamom</h4>
+      </div>
+      <div class="spice-box">
+        <img src="dryc2.jpg" alt="Coconut Meat">
+        <h4>Coconut Meat</h4>
+      </div>
+      <div class="spice-box">
+        <img src="jag.jpg" alt="Jaggery">
+        <h4>Jaggery</h4>
+      </div>
+      <div class="spice-box">
+        <img src="sugar1.jpg" alt="Sugar">
+        <h4>Sugar</h4>
+      </div>
+      <div class="spice-box">
+        <img src="oni.jpg" alt="Onion">
+        <h4>Onion</h4>
+      </div>
+            <div class="spice-box">
+        <img src="redc.jpg" alt="Onion">
+        <h4>Red Chilli</h4>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2 class="section-title">Contact Us</h2>
+    <div class="about">
+      <p>📧 Email: contact@flamingoflys.com</p>
+      <p>📞 Phone: +91-9876543210</p>
+      <button class="cta-btn" onclick="alert('Thank you for contacting us!')">Send Message</button>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2025 FLAMINGO FLY'S AS PVT. LTD. | All rights reserved.
+  </footer>
+
+  <script>
+    console.log("Welcome to FLAMINGO FLY'S AS PVT. LTD.");
+  </script>
+</body>
+</html>

@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>FLAMINGO FLY'S AS PVT. LTD. | Home</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    * {
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 0;
+      color: #333;
+    }
+
+    header {
+      background: url('home.jpg') no-repeat center center/cover;
+      height: 90vh;
+      color: white;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      text-shadow: 2px 2px 6px rgba(0,0,0,0.5);
+      position: relative;
+    }
+
+    .logo {
+      position: absolute;
+      top: 20px;
+      left: 20px;
+      width: 80px;
+      height: auto;
+      border-radius: 10px;
+      background: rgba(255,255,255,0.2);
+      padding: 5px;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      margin: 0.5rem 0;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      margin: 0;
+    }
+
+    nav {
+      background-color:#a32047;
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      padding: 1rem;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      padding: 0.3rem 0.5rem;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    section {
+      padding: 2rem;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .section-title {
+      text-align: center;
+      color: #e85a4f;
+      margin-bottom: 1rem;
+    }
+
+    .spices {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 1.2rem;
+    }
+
+    .spice-card {
+      background: white;
+      padding: 1rem;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+      text-align: center;
+      transition: transform 0.3s;
+    }
+
+    .spice-card:hover {
+      transform: scale(1.05);
+    }
+
+    .states {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 1rem;
+    }
+
+    .state-box {
+      background: #fbeee0;
+      padding: 1rem;
+      border-left: 5px solid #e85a4f;
+      border-radius: 6px;
+      width: 200px;
+      text-align: center;
+    }
+
+    .about {
+      text-align: center;
+    }
+
+    .cta-btn {
+      margin-top: 1rem;
+      padding: 0.8rem 1.5rem;
+      background: #e85a4f;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .cta-btn:hover {
+      background: #c2453c;
+    }
+
+    footer {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+      font-size: 0.9rem;
+    }
+    .intro {
+      text-align: center;
+      animation: fadeIn 1s ease-in;
+    }
+
+
+  </style>
+</head>
+<body>
+
+
+
+  <nav>
+    <a href="file:///C:/Users/sahil%20dhanaji%20dhaval/OneDrive/Desktop/website/home1.html ">Home</a>
+    <a href="file:///C:/Users/sahil%20dhanaji%20dhaval/OneDrive/Desktop/website/products1.html">Products</a>
+    <a href="file:///C:/Users/sahil%20dhanaji%20dhaval/OneDrive/Desktop/website/overviews.html ">Overview</a>
+    <a href="file:///C:/Users/sahil%20dhanaji%20dhaval/OneDrive/Desktop/website/help.html ">Help Us</a>
+  </nav>
+
+    <header>
+   
+    <h1>FLAMINGO FLY'S AS PVT. LTD.</h1>
+    <p>Delivering Quality Spices Across India</p>
+  </header>
+
+    <section class="intro" id="about">
+    <h2 class="section-title">Company Profile </h2>
+    <p>Industry: Spices & Agro Products</p>
+    <p>
+FLAMINGO FLY'S AS PVT. LTD was established in 2019 with the vision to deliver premium quality spices across India.
+ Since its inception, the company has built a strong reputation for providing fresh, pure,
+  and aromatic spice materials to its customers. With a commitment to quality, transparency, 
+  and timely delivery, the company has grown steadily and now operates actively in four major states.   </p>
+    </section>
+    
+  <section id="about">
+    <h2 class="section-title">About Us</h2>
+    <p class="about">
+      We are a dynamic spice company operating across Maharashtra, Gujarat, Rajasthan,
+      and Andhra Pradesh. From storing premium raw materials to distributing quality spices,
+      we ensure flavor and freshness in every pinch.
+    </p>
+    <div class="about">
+      <button class="cta-btn" onclick="scrollToSection('spices')">Explore Spices</button>
+    </div>
+  </section>
+
+  <!-- New Mission and Vision Section -->
+  <section id="mission">
+    <h2 class="section-title">Our Mission & Vision</h2>
+    <div class="about">
+      <p><strong>Mission:</strong> To deliver the finest quality spices at affordable prices across India, ensuring purity, flavor, and freshness in every pack.</p>
+      <p><strong>Vision:</strong> To become one of India’s most trusted and top-performing spice brands, known for innovation, sustainability, and customer-first approach.</p>
+    </div>
+
+  
+
+    <h3 style="text-align:center; color:#e85a4f; margin-top:2rem;">Our Goals</h3>
+     <p>Our goal is to expand operations across all Indian states by 2030,
+       launch a premium organic spice line, build a network of over 500 distributors
+        and partners, increase global export potential, and strengthen our brand recognition through digital platforms.</p>
+
+    <div class="about" style="margin-top: 2rem;">
+      <button class="cta-btn" onclick="scrollToSection('contact')">Join Our Journey</button>
+    </div>
+  </section>
+
+<!-- ... (remaining code continues unchanged) -->
+
+
+  <section id="spices">
+    <h2 class="section-title">Our Spices</h2>
+    <div class="spices">
+    <div class="spice-card">🍂<br><strong>Cumin</strong></div>
+    <div class="spice-card">🌶️<br><strong>Red Chili</strong></div>
+    <div class="spice-card">🌾<br><strong>Mustard</strong></div>
+    <div class="spice-card">🍃<br><strong>Cardamom</strong></div>
+    <div class="spice-card">🥥<br><strong>Coconut Meat</strong></div>
+    <div class="spice-card">🍯<br><strong>Jaggery</strong></div>
+    <div class="spice-card">🧂<br><strong>Sugar</strong></div>
+    <div class="spice-card">🧅<br><strong>Onion</strong></div>
+     
+    </div>
+  </section>
+
+  <section id="states">
+    <h2 class="section-title">Where We Operate</h2>
+    <div class="states">
+      <div class="state-box"><strong>Maharashtra</strong><br>Pune, Mumbai, Solapur, Nagpur, Nashik</div>
+      <div class="state-box"><strong>Gujarat</strong><br>Ahmedabad, Surat, Rajkot, Vadodara</div>
+      <div class="state-box"><strong>Rajasthan</strong><br>Jodhpur, Jaipur, Udaipur, Bikaner</div>
+      <div class="state-box"><strong>Andhra Pradesh</strong><br>Vijayawada, Visakhapatnam, Guntur, Tirupati</div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2 class="section-title">Contact Us</h2>
+    <div class="about">
+      <p>📧 Email: contact@flamingoflys.com</p>
+      <p>📞 Phone: +91-9876543210</p>
+      <button class="cta-btn" onclick="alert('Thank you for contacting us!')">Send Message</button>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2025 FLAMINGO FLY'S AS PVT. LTD. | All rights reserved.
+  </footer>
+
+  <script>
+    function scrollToSection(id) {
+      document.getElementById(id).scrollIntoView({ behavior: 'smooth' });
+    }
+  </script>
+
+</body>
+</html>

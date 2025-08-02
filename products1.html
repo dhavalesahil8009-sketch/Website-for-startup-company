@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FLAMINGO FLY'S | Spice Shop</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      background: #fffaf2;
+      color: #333;
+    }
+
+    header {
+      background: #f44848;
+      color: white;
+      text-align: center;
+      padding: 2rem 1rem;
+    }
+     nav {
+      background-color: #a32047;
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      padding: 1rem;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      padding: 0.3rem 0.5rem;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+
+    header h1 {
+      font-size: 2rem;
+      margin: 0;
+    }
+
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.5rem;
+      padding: 2rem;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .product-card {
+      background: white;
+      padding: 1rem;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+    .product-card img {
+      width: 80px;
+      height: 80px;
+      object-fit: cover;
+      margin-bottom: 0.5rem;
+    }
+
+    .product-card h3 {
+      margin: 0.5rem 0 0.2rem;
+    }
+
+    .price {
+      color: #777;
+    }
+
+    .btn-group {
+      margin-top: 0.7rem;
+      display: flex;
+      justify-content: space-between;
+    }
+
+    .btn {
+      padding: 0.4rem 0.8rem;
+      border: none;
+      border-radius: 5px;
+      font-size: 0.9rem;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .btn.add {
+      background: #28a745;
+      color: white;
+    }
+
+    .btn.more {
+      background: #007bff;
+      color: white;
+    }
+
+    .btn:hover {
+      opacity: 0.85;
+    }
+
+    .cart {
+      background: #fff;
+      margin: 2rem auto;
+      padding: 1rem 2rem;
+      max-width: 900px;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.08);
+    }
+
+    .cart h2 {
+      text-align: center;
+      color: #e85a4f;
+    }
+
+    .cart ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .cart li {
+      border-bottom: 1px solid #eee;
+      padding: 0.5rem 0;
+    }
+
+    .total {
+      text-align: right;
+      font-weight: bold;
+      margin-top: 1rem;
+    }
+    .about {
+      text-align: center;
+    }
+    .section-title {
+      text-align: center;
+    }
+    .send-email {
+      text-align: center;
+      margin-top: 1.5rem;
+    }
+
+    .send-email a {
+      background: #e85a4f;
+      color: white;
+      padding: 0.7rem 1.5rem;
+      text-decoration: none;
+      border-radius: 5px;
+    }
+
+    footer {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 2rem;
+    }
+
+    @media (max-width: 600px) {
+      .btn-group {
+        flex-direction: column;
+        gap: 0.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="file:///C:/Users/sahil%20dhanaji%20dhaval/OneDrive/Desktop/website/home1.html ">Home</a>
+    <a href="file:///C:/Users/sahil%20dhanaji%20dhaval/OneDrive/Desktop/website/products1.html">Products</a>
+    <a href="file:///C:/Users/sahil%20dhanaji%20dhaval/OneDrive/Desktop/website/overviews.html ">Overview</a>
+    <a href="file:///C:/Users/sahil%20dhanaji%20dhaval/OneDrive/Desktop/website/help.html ">Help Us</a>
+  </nav>
+  <header>
+    <h1>FLAMINGO FLY'S SPICES</h1>
+    <p>Shop Fresh & Authentic Indian Spices</p>
+  </header>
+
+  <section class="product-grid" id="product-grid">
+    <!-- Product Cards inserted via JS -->
+  </section>
+
+  <section class="cart">
+    <h2>Your Cart</h2>
+    <ul id="cart-list"></ul>
+    <div class="total" id="total-amount">Total: ₹0.00</div>
+    <div class="send-email">
+      <a href="#" id="email-link">Send Order</a>
+    </div>
+  </section>
+  <section id="contact">
+    <h2 class="section-title">Contact Us</h2>
+    <div class="about">
+      <p>📧 Email: contact@flamingoflys.com</p>
+      <p>📞 Phone: +91-9876543210</p>
+      <button class="cta-btn" onclick="alert('Thank you for contacting us!')">Send Message</button>
+    </div>
+  </section>
+  <footer>
+    &copy; 2025 FLAMINGO FLY'S AS PVT. LTD.
+  </footer>
+
+  <script>
+    const products = [
+      { name: "Cumin", price: 140, img: "cum3.jpg", more: "file:///C:/Users/sahil%20dhanaji%20dhaval/OneDrive/Desktop/website/cumin.html" },
+      { name: "Mustard", price: 100, img: "must3.jpg", more: "file:///C:/Users/sahil%20dhanaji%20dhaval/OneDrive/Desktop/website/mustard1.html" },
+      { name: "Cardamom", price: 950, img: "card.jpg", more: "file:///C:/Users/sahil%20dhanaji%20dhaval/OneDrive/Desktop/website/cardamom1.html" },
+      { name: "Coconut Meat", price: 180, img: "dryc.jpg", more: "file:///C:/Users/sahil%20dhanaji%20dhaval/OneDrive/Desktop/website/coconut_meat.html" },
+      { name: "Jaggery", price: 60, img: "jag.jpg", more: "file:///C:/Users/sahil%20dhanaji%20dhaval/OneDrive/Desktop/website/jaggery.html" },
+      { name: "Sugar", price: 45, img: "sugar1.jpg", more: "file:///C:/Users/sahil%20dhanaji%20dhaval/OneDrive/Desktop/website/sugar1.html" },
+      { name: "Onion", price: 20, img: "oni4.jpg", more: "file:///C:/Users/sahil%20dhanaji%20dhaval/OneDrive/Desktop/website/onion1.html" },
+      { name: "Red Chilli", price: 200, img: "redc.jpg", more: "file:///C:/Users/sahil%20dhanaji%20dhaval/OneDrive/Desktop/website/red_chili.html" },
+    ];
+
+    const cart = [];
+
+    const productGrid = document.getElementById('product-grid');
+    const cartList = document.getElementById('cart-list');
+    const totalAmount = document.getElementById('total-amount');
+    const emailLink = document.getElementById('email-link');
+
+    function renderProducts() {
+      products.forEach(p => {
+        const card = document.createElement('div');
+        card.className = 'product-card';
+        card.innerHTML = `
+          <img src="${p.img}" alt="${p.name}">
+          <h3>${p.name}</h3>
+          <div class="price">₹${p.price}/kg</div>
+          <div class="btn-group">
+            <button class="btn add" onclick="addToCart('${p.name}', ${p.price})">Add to Cart</button>
+            <button class="btn more" onclick="viewMore('${p.more}')">More</button>
+          </div>
+        `;
+        productGrid.appendChild(card);
+      });
+    }
+
+    function addToCart(name, price) {
+      const qty = prompt(`Enter quantity (in KG) for ${name}:`);
+      const kg = parseFloat(qty);
+      if (!isNaN(kg) && kg > 0) {
+        cart.push({ name, price, qty: kg });
+        updateCart();
+      } else {
+        alert("Please enter a valid number.");
+      }
+    }
+
+    function updateCart() {
+      cartList.innerHTML = "";
+      let total = 0;
+
+      cart.forEach((item, i) => {
+        const itemTotal = item.qty * item.price;
+        total += itemTotal;
+        const li = document.createElement('li');
+        li.textContent = `${i + 1}. ${item.name} - ${item.qty} kg - ₹${itemTotal.toFixed(2)}`;
+        cartList.appendChild(li);
+      });
+
+      totalAmount.textContent = `Total: ₹${total.toFixed(2)}`;
+
+      const body = cart.map((item, i) =>
+        `${i + 1}. ${item.name} - ${item.qty} kg - ₹${(item.price * item.qty).toFixed(2)}`
+      ).join("%0D%0A");
+
+      emailLink.href = `mailto:contact@flamingoflys.com?subject=Spice Order&body=Hello,%0D%0A%0D%0AI would like to order:%0D%0A${body}%0D%0A%0D%0ATotal: ₹${total.toFixed(2)}%0D%0A%0D%0ARegards,`;
+    }
+
+    function viewMore(link) {
+      window.open(link, '_blank');
+    }
+
+    renderProducts();
+  </script>
+
+</body>
+</html>
